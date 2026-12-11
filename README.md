@@ -1,83 +1,49 @@
-# Proyek Kartu Profil — Project Utuh Pertemuan 4–6
+📱 Aplikasi Profil Saya – Mahasiswa Informatika
 
-Project Android **lengkap dan berdiri sendiri** (gabungan final Pertemuan 4, 5,
-dan 6 Pemrograman Mobile): aplikasi **Kartu Profil** yang sudah interaktif.
+📖 Deskripsi Proyek
 
-- Pertemuan 4: struktur project Android + Activity.
-- Pertemuan 5: UI dasar (TextView, EditText, Button, ImageView, LinearLayout,
-  ScrollView, resource strings/colors).
-- Pertemuan 6: event handling & navigasi — tombol **Simpan** membaca nama &
-  email, menampilkan Toast, lalu pindah ke layar kedua (`SecondActivity`)
-  sambil membawa data lewat Intent `putExtra`; tombol **Batal** membersihkan
-  kolom; tekan lama **Simpan** menampilkan petunjuk di teks status.
+Aplikasi Profil Saya merupakan aplikasi Android yang dibuat menggunakan Android Studio. Aplikasi ini dirancang untuk membantu pengguna memasukkan dan mengelola informasi profil mahasiswa melalui tampilan yang sederhana dan mudah digunakan.
 
-Package: `com.example.belajarmobile` • Min SDK 24 • Target/Compile SDK 34
-Gradle 8.7 • Android Gradle Plugin 8.5.2 • Kotlin 2.0.20 • AppCompat 1.7.0
+Aplikasi ini memiliki tampilan dengan tema warna hijau muda serta beberapa fitur untuk mengelola data profil pengguna.
 
-## Syarat di komputer yang dipakai
+🛠️ Teknologi dan Komponen Utama
 
-- **JDK 17** terpasang (cek: `java -version`).
-- **Android SDK** terpasang (Command-line Tools + platform android-34).
-- HP Android dengan USB debugging aktif — kabel USB **atau** adb wireless.
+- Android Studio
+- Kotlin
+- Android XML Layout
+- EditText
+- TextView
+- Button
+- ImageView
 
-## Cara menjalankan
+🚀 Fitur Utama Aplikasi
 
-1. Ekstrak ZIP ini, lalu buka folder `proyek-kartu-profil-p4-p6` di VS Code
-   (File → Open Folder). Pastikan folder yang dibuka adalah folder yang berisi
-   `gradlew.bat` — bukan folder di dalamnya.
-2. Hubungkan HP:
-   - USB: colok kabel, ketuk **Izinkan** bila muncul dialog di HP.
-   - Wireless (Android 11+): HP & laptop satu WiFi → Opsi Pengembang →
-     Wireless debugging → `adb pair <IP:port-pairing>` lalu
-     `adb connect <IP:port-koneksi>`.
-3. Cek HP terbaca:
+1. Form Profil: Memasukkan nama lengkap, alamat email, dan tahun lahir.
+2. Simpan: Tombol untuk menyimpan data profil.
+3. Batal: Tombol untuk membatalkan input.
+4. Hapus Data Tersimpan: Tombol untuk menghapus data profil yang tersimpan.
+5. Lihat Pengguna: Fitur untuk melihat daftar pengguna.
+6. Fitur Perangkat: Fitur untuk mengakses halaman fitur perangkat.
 
-   ```
-   adb devices
-   ```
+📸 Dokumentasi Tangkapan Layar (Screenshots)
 
-   Statusnya harus `device`.
-4. Build & pasang dari terminal VS Code (PowerShell):
+No.| Tampilan| Preview| Keterangan
+1| Halaman Utama| "screenshots/halaman-utama.png"| Tampilan utama aplikasi Profil Saya.
+2| Form Nama| "screenshots/form-nama.png"| Kolom input nama lengkap.
+3| Form Email| "screenshots/form-email.png"| Kolom input alamat email.
+4| Tahun Lahir| "screenshots/tahun-lahir.png"| Kolom input tahun lahir.
+5| Tombol Simpan dan Batal| "screenshots/tombol.png"| Tombol pengelolaan input profil.
+6| Hapus Data| "screenshots/hapus-data.png"| Fitur penghapusan data tersimpan.
+7| Lihat Pengguna| "screenshots/lihat-pengguna.png"| Halaman daftar pengguna.
+8| Fitur Perangkat| "screenshots/fitur-perangkat.png"| Halaman fitur perangkat.
 
-   ```powershell
-   .\gradlew installDebug
-   ```
+⚙️ Cara Menjalankan Aplikasi
 
-   (Git Bash/macOS/Linux: `./gradlew installDebug`)
-5. Aplikasi **Kartu Profil** terpasang di HP — buka dari daftar aplikasi.
+1. Buka project menggunakan Android Studio.
+2. Tunggu proses Gradle selesai.
+3. Hubungkan HP atau gunakan emulator Android.
+4. Klik tombol Run untuk menjalankan aplikasi.
 
-> **Build pertama lebih lama** karena Gradle 8.7 dan semua dependency
-> diunduh dulu — pastikan ada internet. Build berikutnya jauh lebih cepat.
+📝 Kesimpulan
 
-## Bila muncul "SDK location not found"
-
-Buat file `local.properties` di folder akar project (sejajar `gradlew.bat`)
-berisi satu baris yang menunjuk folder SDK di komputer itu, contoh Windows:
-
-```
-sdk.dir=C\:\\Users\\NamaKamu\\AppData\\Local\\Android\\Sdk
-```
-
-Contoh Linux: `sdk.dir=/home/namakamu/Android/Sdk`
-
-## Alur uji di HP
-
-1. Isi nama dan email → tekan **Simpan** → muncul Toast, lalu pindah ke layar
-   kedua yang menampilkan nama & email tadi.
-2. Tekan **Kembali** (atau Back di HP) → kembali ke formulir.
-3. Tekan **Batal** → kedua kolom kosong lagi.
-4. Tekan **lama** tombol Simpan → petunjuk muncul di teks status.
-
-Catatan: `SecondActivity` tidak bisa lagi dibuka lewat
-`adb shell am start` seperti di Pertemuan 5 — memang disengaja karena
-`android:exported="false"`; layar kedua hanya dibuka dari dalam aplikasi
-lewat Intent.
-
-## Troubleshooting ringkas
-
-- `The term '.\gradlew' is not recognized` → terminal belum berada di folder
-  akar project (yang ada `gradlew.bat`-nya). `cd` ke folder itu dulu.
-- `No connected devices` → ulangi langkah 2–3; pada wireless, port berubah
-  setiap Wireless debugging dinyalakan ulang.
-- `Unsupported class file major version` → JDK yang terbaca bukan 17.
-- Aplikasi crash → jalankan `adb logcat *:E`, cari baris `FATAL EXCEPTION`.
+Aplikasi Profil Saya merupakan proyek pembelajaran pemrograman mobile yang menerapkan pembuatan antarmuka Android dan pengelolaan data profil pengguna. Melalui aplikasi ini, mahasiswa dapat mempelajari pembuatan form input serta penggunaan tombol untuk menjalankan fungsi aplikasi.
