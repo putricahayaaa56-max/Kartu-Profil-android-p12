@@ -27,16 +27,45 @@ Aplikasi ini memiliki tampilan dengan tema warna hijau muda serta beberapa fitur
 
 📸 Dokumentasi Tangkapan Layar (Screenshots)
 
-No.| Tampilan| Preview| Keterangan
-1| Halaman Utama| "screenshots/halaman-utama.png"| Tampilan utama aplikasi Profil Saya.
-2| Form Nama| "screenshots/form-nama.png"| Kolom input nama lengkap.
-3| Form Email| "screenshots/form-email.png"| Kolom input alamat email.
-4| Tahun Lahir| "screenshots/tahun-lahir.png"| Kolom input tahun lahir.
-5| Tombol Simpan dan Batal| "screenshots/tombol.png"| Tombol pengelolaan input profil.
-6| Hapus Data| "screenshots/hapus-data.png"| Fitur penghapusan data tersimpan.
-7| Lihat Pengguna| "screenshots/lihat-pengguna.png"| Halaman daftar pengguna.
-8| Fitur Perangkat| "screenshots/fitur-perangkat.png"| Halaman fitur perangkat.
+## Tampilan Aplikasi
 
+## Tampilan Aplikasi
+
+### 1. Tampilan awal
+![Gambar 1](WhatsApp%20Image%202026-12-11%20at%2020.33.22.jpeg)
+
+### 2. Pengisian form Data Diri
+![Gambar 2](WhatsApp%20Image%202026-12-11%20at%2020.33.53.jpeg)
+
+### 3.Halaman kedua (Tentang saya)
+![Gambar 3](WhatsApp%20Image%202026-12-11%20at%2020.34.40.jpeg)
+
+### 4.Dta tersimpan (saat aplikasi dibuka ulang) 
+![Gambar 4](WhatsApp%20Image%202026-12-11%20at%2020.37.34.jpeg)
+
+### 5. Tampilan profil 
+![Gambar 5](WhatsApp%20Image%202026-12-11%20at%2020.37.34%20(1).jpeg)
+
+### 6. Daftar pengguna(online)
+![Gambar 6](WhatsApp%20Image%202026-12-11%20at%2020.37.57.jpeg)
+
+### 7. Daftar pengguna(offline)
+![Gambar 7](WhatsApp%20Image%202026-12-11%20at%2020.40.34.jpeg)
+
+### 8. Tombol fitur Perangkat
+![Gambar 8](WhatsApp%20Image%202026-12-11%20at%2020.40.34%20(1).jpeg)
+
+### 9. Tampilan layar fitur perangkat
+![Gambar 9](WhatsApp%20Image%202026-12-11%20at%2020.40.33.jpeg)
+
+### 10. Tampilan notifikasi lokal
+![Gambar 10](WhatsApp%20Image%202026-12-11%20at%2020.41.25.jpeg)
+
+### 11. Tampilan fitur kamera
+![Gambar 11](WhatsApp%20Image%202026-12-11%20at%2020.42.00.jpeg)
+
+### 12. Tampilan fitur lokasi GPS
+![Gambar 12](WhatsApp%20Image%202026-12-11%20at%2020.42.09.jpeg)
 ⚙️ Cara Menjalankan Aplikasi
 
 1. Buka project menggunakan Android Studio.
